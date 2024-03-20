@@ -54,7 +54,6 @@
   ],
   "scripts": {
     "dev": "gulp serve",
-    "build": "gulp",
     "patch": "gulp patch",
     "minor": "gulp minor",
     "major": "gulp major",
